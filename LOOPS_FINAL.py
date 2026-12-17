@@ -19,7 +19,7 @@ l = int(input("ENTER THE NUMBER TO START"))
 for i in range(l ,0,-1):
     print(i)
 """
-"""print("::::::::::::::::TABLE PROGRRAM::::::::::::::::::::::")
+"""print(":::::::::::::::TABLE PROGRRAM::::::::::::::::::::::")
 number = int(input("ENTER NUMBER FOR TABLE"))
 for i in range(1,11,1):
     print(f"{number} X {i} = {number*i}")"""
