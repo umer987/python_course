@@ -14,7 +14,7 @@ j = int(input("ENTER THE NUMBER TO STOP"))
 for i in range(l,j+1,1):
     print(i)"""
 
-"""#print negative number to 
+"""#print negative number t
 l = int(input("ENTER THE NUMBER TO START"))
 for i in range(l ,0,-1):
     print(i)
